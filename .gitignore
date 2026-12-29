@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# Generated databases and caches
+vector_db/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

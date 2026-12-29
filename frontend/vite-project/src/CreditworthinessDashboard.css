@@ -1,0 +1,447 @@
+.credit-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.credit-dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.credit-dashboard-header h2 {
+  margin: 0;
+  color: #1b3c31;
+  font-family: "Manrope", sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.credit-dashboard-header > div > p:last-child {
+  margin: 7px 0 0;
+  color: #7e8d86;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.credit-indicative-badge {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border: 1px solid #e6d9bb;
+  border-radius: 20px;
+  background: #fff8e9;
+  color: #87692e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.credit-disclaimer-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid #f0e2c4;
+  border-radius: 10px;
+  background: #fffaf0;
+}
+
+.credit-disclaimer-banner > span {
+  display: grid;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f0e3c9;
+  color: #80652e;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.credit-disclaimer-banner p {
+  color: #756644;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.credit-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.credit-metric-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #e6ece8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.credit-metric-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 12px;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf5f0;
+  color: #317454;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.credit-metric-card > p {
+  margin: 0 0 7px;
+  color: #7a8982;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.credit-metric-card > strong {
+  display: block;
+  overflow: hidden;
+  color: #233f34;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.credit-metric-detail {
+  display: block;
+  margin-top: 6px;
+  color: #909c96;
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.credit-dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 14px;
+}
+
+.credit-panel {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e6ece8;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.credit-obligations-panel {
+  grid-column: 1 / -1;
+}
+
+.credit-obligation-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.credit-obligation-grid > div {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #e8edeb;
+  border-radius: 9px;
+  background: #fbfcfb;
+}
+
+.credit-obligation-grid span {
+  display: block;
+  color: #78877f;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.credit-obligation-grid strong {
+  display: block;
+  margin-top: 7px;
+  color: #294339;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.credit-obligation-grid p,
+.credit-obligation-note {
+  margin: 6px 0 0;
+  color: #87948e;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.credit-obligation-note {
+  margin-top: 11px;
+}
+
+.credit-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.credit-panel-heading .eyebrow {
+  margin-bottom: 5px;
+}
+
+.credit-panel-heading h3 {
+  margin: 0;
+  color: #294339;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.credit-reference-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #89968f;
+  font-size: 9px;
+}
+
+.credit-reference-key > span {
+  width: 8px;
+  height: 8px;
+  border: 2px solid #c3984b;
+  border-radius: 50%;
+}
+
+.credit-dscr-gauge {
+  margin: 16px 0;
+}
+
+.credit-dscr-gauge-heading,
+.credit-dscr-scale {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.credit-dscr-gauge-heading > span {
+  color: #64766d;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.credit-dscr-gauge-heading > strong {
+  color: #264538;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+}
+
+.credit-dscr-track {
+  position: relative;
+  height: 10px;
+  margin-top: 9px;
+  overflow: visible;
+  border-radius: 8px;
+  background: #edf1ef;
+}
+
+.credit-dscr-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #dba36a 0%, #72ad87 60%, #37825c 100%);
+  transition: width 0.25s ease;
+}
+
+.credit-dscr-target {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 18px;
+  background: #a97931;
+}
+
+.credit-dscr-scale {
+  margin-top: 6px;
+  color: #9aa49f;
+  font-size: 9px;
+}
+
+.credit-dscr-explanation {
+  margin-top: 20px;
+  padding: 13px;
+  border-radius: 9px;
+  background: #f7faf8;
+}
+
+.credit-dscr-explanation strong {
+  color: #385648;
+  font-size: 11px;
+}
+
+.credit-dscr-explanation p {
+  margin-top: 6px;
+  color: #78877f;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.credit-risk-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: -4px 0 12px;
+}
+
+.credit-risk-counts span {
+  padding: 5px 8px;
+  border-radius: 15px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.healthy-count {
+  background: #eaf5ee;
+  color: #28714d;
+}
+
+.warning-count {
+  background: #fff0e8;
+  color: #a14d2c;
+}
+
+.missing-count {
+  background: #edf3fa;
+  color: #476b9a;
+}
+
+.credit-risk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.credit-risk-item {
+  padding: 11px 12px;
+  border: 1px solid #e8edeb;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.credit-risk-item.healthy {
+  border-color: #d7eadf;
+  background: #f7fbf8;
+}
+
+.credit-risk-item.warning {
+  border-color: #f1ddd2;
+  background: #fffaf7;
+}
+
+.credit-risk-item.missing {
+  border-color: #d9e4f0;
+  background: #f8faff;
+}
+
+.credit-risk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.credit-risk-badge > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.credit-risk-item.healthy .credit-risk-badge {
+  color: #28714d;
+}
+
+.credit-risk-item.warning .credit-risk-badge {
+  color: #a14d2c;
+}
+
+.credit-risk-item.missing .credit-risk-badge {
+  color: #476b9a;
+}
+
+.credit-risk-item > p {
+  margin: 6px 0 0;
+  color: #5f7067;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.credit-risk-empty {
+  padding: 15px;
+  border-radius: 9px;
+  background: #f7faf8;
+  color: #7d8b85;
+  font-size: 11px;
+}
+
+.credit-assessment-note {
+  color: #87948e;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1050px) {
+  .credit-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .credit-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .credit-obligations-panel {
+    grid-column: auto;
+  }
+
+  .credit-obligation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .credit-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .credit-dashboard-header h2 {
+    font-size: 20px;
+  }
+
+  .credit-metric-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .credit-metric-card {
+    padding: 12px;
+  }
+
+  .credit-metric-card > strong {
+    font-size: 15px;
+  }
+
+  .credit-panel {
+    padding: 15px;
+  }
+
+  .credit-obligation-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,17 @@
+
+date,description,credit,debit,category
+2026-10-01,Customer payment A,220000,0,sales_revenue
+2026-10-03,Raw material purchase,0,80000,cost_of_goods_sold
+2026-10-15,Customer payment B,180000,0,sales_revenue
+2026-10-19,Employee salaries,0,35000,operating_expense
+2026-11-01,Customer payment C,250000,0,sales_revenue
+2026-11-05,Factory rent,0,40000,operating_expense
+2026-11-15,Customer payment D,160000,0,sales_revenue
+2026-11-20,Electricity bill,0,12500,operating_expense
+2026-12-02,Customer payment E,200000,0,sales_revenue
+2026-12-06,Inventory purchase,0,70000,cost_of_goods_sold
+2026-12-10,Delivery expenses,0,50000,operating_expense
+2026-12-16,Other operating expenses,0,75000,operating_expense
+2026-12-18,Bank loan received,100000,0,loan_proceeds
+2026-12-20,Loan principal repayment,0,20000,loan_repayment
+2026-12-21,Loan interest payment,0,5000,interest_expense

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+python-multipart
+pytest
+python-dotenv
+langchain
+langchain-core
+langchain-google-genai
+langchain-chroma
+chromadb
+pypdf
+langchain-text-splitters
+sqlalchemy
+psycopg2-binary
