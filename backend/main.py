@@ -49,6 +49,7 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://[::1]:5173",
         "https://finsight-frontend-phi.vercel.app"
+        "https://finsight-frontend-8fvcp3d08-kpm30107-9163s-projects.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
